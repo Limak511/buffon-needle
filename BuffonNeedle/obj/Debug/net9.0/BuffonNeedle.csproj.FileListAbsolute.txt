@@ -1,0 +1,28 @@
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\bin\Debug\net9.0\BuffonNeedle.exe
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\bin\Debug\net9.0\BuffonNeedle.deps.json
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\bin\Debug\net9.0\BuffonNeedle.runtimeconfig.json
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\bin\Debug\net9.0\BuffonNeedle.dll
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\bin\Debug\net9.0\BuffonNeedle.pdb
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.AssemblyInfoInputs.cache
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.AssemblyInfo.cs
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.csproj.CoreCompileInputs.cache
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.dll
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\refint\BuffonNeedle.dll
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.pdb
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.genruntimeconfig.cache
+C:\Users\Yung Szopen\source\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\ref\BuffonNeedle.dll
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\bin\Debug\net9.0\BuffonNeedle.exe
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\bin\Debug\net9.0\BuffonNeedle.deps.json
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\bin\Debug\net9.0\BuffonNeedle.runtimeconfig.json
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\bin\Debug\net9.0\BuffonNeedle.dll
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\bin\Debug\net9.0\BuffonNeedle.pdb
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.GeneratedMSBuildEditorConfig.editorconfig
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.AssemblyInfoInputs.cache
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.AssemblyInfo.cs
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.csproj.CoreCompileInputs.cache
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.dll
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\refint\BuffonNeedle.dll
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.pdb
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\BuffonNeedle.genruntimeconfig.cache
+H:\Format - 16.09.25\repos\BuffonNeedle\BuffonNeedle\obj\Debug\net9.0\ref\BuffonNeedle.dll
